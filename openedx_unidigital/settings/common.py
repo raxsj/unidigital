@@ -29,7 +29,7 @@ def plugin_settings(settings):
         "openedx_unidigital.edxapp_wrapper.backends.student_q_v1"
     )
     settings.OPENEDX_UNIDIGITAL_INSTRUCTOR_BACKEND = (
-        "openedx_unidigital.edxapp_wrapper.backends.instructor_q_v1"
+        "openedx_unidigital.edxapp_wrapper.backends.instructor_r_v1"
     )
     settings.OPENEDX_UNIDIGITAL_XMODULE_BACKEND = (
         "openedx_unidigital.edxapp_wrapper.backends.xmodule_q_v1"
